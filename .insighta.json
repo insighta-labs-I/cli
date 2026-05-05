@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIwMTlkZDBiNC0wYzc5LTdjNjItODlmZC0xMmQzNmI1MDNiMGUiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzgwMDI2MTEsImV4cCI6MTc3ODAwMjc5MX0.QUdlYykWyCxRG6InXgZnU6Baq2DbQ3HJk4MUUy47wMI",
+  "refresh_token": "c4e316abf0c1bbd2e17bf12fc3460154224ba9bf8b21973f3c98bd31c66833604b7ca1ffa466f638",
+  "user": {
+    "id": "019dd0b4-0c79-7c62-89fd-12d36b503b0e",
+    "github_id": "52762476",
+    "username": "michycipher",
+    "email": null,
+    "avatar_url": "https://avatars.githubusercontent.com/u/52762476?v=4",
+    "role": "admin",
+    "is_active": true,
+    "last_login_at": "2026-05-05T14:49:00.329Z",
+    "created_at": "2026-04-27T20:49:13.849Z"
+  }
+}
